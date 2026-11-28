@@ -100,11 +100,11 @@ with elevated privileges.
 ## Arch Linux
 
 An Arch Linux PKGBUILD is maintained in [`packaging/arch/PKGBUILD`](packaging/arch/PKGBUILD).
-It builds from a versioned GitHub source archive. The package recipe is not yet
-published to the AUR; a tagged source release and a verified source checksum
-are required before publication. An AUR submission also needs the packaging
-sources' 0BSD license and REUSE metadata, separate from cbimgv's Apache
-application license.
+It builds from a versioned GitHub source archive.
+
+```sh
+yay -S cbimgv
+```
 
 ## License
 
