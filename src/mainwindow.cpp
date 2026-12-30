@@ -84,9 +84,11 @@ MainWindow::MainWindow(
         QSizePolicy::Preferred
     );
     m_dimensionsLabel = new QLabel;
-    m_dimensionsLabel->setMinimumWidth(0);
+    m_dimensionsLabel->setMinimumWidth(
+        m_dimensionsLabel->fontMetrics().horizontalAdvance("00000 x 00000")
+    );
     m_dimensionsLabel->setSizePolicy(
-        QSizePolicy::Ignored,
+        QSizePolicy::Preferred,
         QSizePolicy::Preferred
     );
     m_zoomLabel = new QLabel;
